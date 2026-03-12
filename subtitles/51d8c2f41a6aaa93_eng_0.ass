@@ -1,0 +1,255 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:10.36,0:00:13.24,Default,,0,0,0,,Have a bite, it’s really tasty.
+Dialogue: 0,0:00:13.32,0:00:16.00,Default,,0,0,0,,Mek Ya’s fish crackers\Nare the best in Cyberaya!
+Dialogue: 0,0:00:16.76,0:00:17.76,Default,,0,0,0,,Beat it!
+Dialogue: 0,0:00:27.08,0:00:28.52,Default,,0,0,0,,What do you want now?
+Dialogue: 0,0:00:56.64,0:00:59.76,Default,,0,0,0,,Hey, don’t leave me!
+Dialogue: 0,0:01:28.00,0:01:28.80,Default,,0,0,0,,Move aside!
+Dialogue: 0,0:01:29.52,0:01:30.84,Default,,0,0,0,,No way.
+Dialogue: 0,0:01:31.12,0:01:32.08,Default,,0,0,0,,Hmph...
+Dialogue: 0,0:01:59.44,0:02:01.04,Default,,0,0,0,,There! Stop her!
+Dialogue: 0,0:02:05.44,0:02:06.48,Default,,0,0,0,,You okay?
+Dialogue: 0,0:02:46.76,0:02:48.12,Default,,0,0,0,,Comot, now!
+Dialogue: 0,0:02:59.28,0:03:02.24,Default,,0,0,0,,Yes, nice! Mission accomplished.
+Dialogue: 0,0:03:02.36,0:03:03.20,Default,,0,0,0,,Good job, Comot.
+Dialogue: 0,0:03:04.12,0:03:04.76,Default,,0,0,0,,Huh?
+Dialogue: 0,0:03:07.04,0:03:08.00,Default,,0,0,0,,Sigh...
+Dialogue: 0,0:03:09.32,0:03:10.40,Default,,0,0,0,,Yes...
+Dialogue: 0,0:03:10.52,0:03:12.32,Default,,0,0,0,,I’m bored too.
+Dialogue: 0,0:03:12.40,0:03:14.56,Default,,0,0,0,,I don’t know when\NI can go on missions again.
+Dialogue: 0,0:03:17.80,0:03:19.68,Default,,0,0,0,,Tsk... What’s wrong\Nwith this thing?
+Dialogue: 0,0:03:32.12,0:03:33.24,Default,,0,0,0,,He’s out.
+Dialogue: 0,0:03:53.12,0:03:55.08,Default,,0,0,0,,Err... Alicia?
+Dialogue: 0,0:03:55.60,0:03:57.16,Default,,0,0,0,,How long have you been\Nusing this route?
+Dialogue: 0,0:03:57.24,0:03:58.88,Default,,0,0,0,,I’ve never seen you here before.
+Dialogue: 0,0:04:00.20,0:04:01.00,Default,,0,0,0,,Wait...
+Dialogue: 0,0:04:01.16,0:04:04.32,Default,,0,0,0,,aren’t you staying\Nin the MATA base?
+Dialogue: 0,0:04:05.12,0:04:06.16,Default,,0,0,0,,No.
+Dialogue: 0,0:04:06.88,0:04:07.76,Default,,0,0,0,,Huh?
+Dialogue: 0,0:04:12.76,0:04:15.76,Default,,0,0,0,,Good morning, Mr. Bidin.
+Dialogue: 0,0:04:16.84,0:04:18.04,Default,,0,0,0,,Morning.
+Dialogue: 0,0:04:26.16,0:04:27.84,Default,,0,0,0,,Hey, what game\Nare you playing?
+Dialogue: 0,0:04:29.32,0:04:30.16,Default,,0,0,0,,Huh?
+Dialogue: 0,0:04:31.64,0:04:34.44,Default,,0,0,0,,Hey, this is not a game!
+Dialogue: 0,0:04:34.56,0:04:37.16,Default,,0,0,0,,Yes... a little bit\Nof revision early in the morning
+Dialogue: 0,0:04:37.24,0:04:38.96,Default,,0,0,0,,to get prepared for class.
+Dialogue: 0,0:04:39.08,0:04:41.52,Default,,0,0,0,,Anyway, the exams\Nare just around the corner.
+Dialogue: 0,0:04:41.60,0:04:43.24,Default,,0,0,0,,Are you for real...
+Dialogue: 0,0:04:43.32,0:04:45.12,Default,,0,0,0,,I’ve never seen\Nyou study before.
+Dialogue: 0,0:04:45.20,0:04:46.12,Default,,0,0,0,,Of course...
+Dialogue: 0,0:04:46.20,0:04:48.52,Default,,0,0,0,,when I’m with you, I’d play games.
+Dialogue: 0,0:04:48.60,0:04:51.36,Default,,0,0,0,,Hmmmh...
+Dialogue: 0,0:04:59.40,0:05:00.20,Default,,0,0,0,,Viktor...
+Dialogue: 0,0:05:00.36,0:05:02.00,Default,,0,0,0,,Do you know where\NAlicia lives?
+Dialogue: 0,0:05:02.08,0:05:02.84,Default,,0,0,0,,How would I know?
+Dialogue: 0,0:05:02.96,0:05:04.00,Default,,0,0,0,,Hmm...
+Dialogue: 0,0:05:23.52,0:05:24.48,Default,,0,0,0,,Uncle...
+Dialogue: 0,0:05:24.88,0:05:26.32,Default,,0,0,0,,what are you doing here?
+Dialogue: 0,0:05:26.40,0:05:28.36,Default,,0,0,0,,What? Pffftt... oh it’s nothing!
+Dialogue: 0,0:05:28.44,0:05:29.92,Default,,0,0,0,,I’m not hiding anything.
+Dialogue: 0,0:05:30.04,0:05:32.64,Default,,0,0,0,,Then, what’s Agent Karya and Alicia
+Dialogue: 0,0:05:32.72,0:05:33.84,Default,,0,0,0,,doing here too?
+Dialogue: 0,0:05:33.96,0:05:38.48,Default,,0,0,0,,Oh, they are... Errr...
+Dialogue: 0,0:05:39.52,0:05:41.40,Default,,0,0,0,,hey, your class is\Nabout to begin! Hurry!
+Dialogue: 0,0:05:41.48,0:05:42.44,Default,,0,0,0,,You don’t want to miss it,
+Dialogue: 0,0:05:42.52,0:05:44.08,Default,,0,0,0,,you could use all the help you can get.
+Dialogue: 0,0:05:48.04,0:05:50.40,Default,,0,0,0,,Phew! Close call.
+Dialogue: 0,0:05:52.88,0:05:54.96,Default,,0,0,0,,And that’s the method
+Dialogue: 0,0:05:55.04,0:05:58.00,Default,,0,0,0,,to chop up water,
+Dialogue: 0,0:05:58.08,0:06:00.88,Default,,0,0,0,,even though many\Nwould say it couldn’t be done.
+Dialogue: 0,0:06:01.52,0:06:03.44,Default,,0,0,0,,Yes, Mr. Bidin... how can I help you?
+Dialogue: 0,0:06:03.60,0:06:05.60,Default,,0,0,0,,I’m good, Madam Munah.
+Dialogue: 0,0:06:05.68,0:06:08.24,Default,,0,0,0,,Hmm, may I see Alicia for a while?
+Dialogue: 0,0:06:08.32,0:06:09.28,Default,,0,0,0,,It’s about the stamp club.
+Dialogue: 0,0:06:09.80,0:06:12.72,Default,,0,0,0,,Wow, you’ve been having\Nmeetings every day!
+Dialogue: 0,0:06:12.80,0:06:14.20,Default,,0,0,0,,Do you really have\Nthat many stamps?
+Dialogue: 0,0:06:14.36,0:06:15.40,Default,,0,0,0,,Alicia!
+Dialogue: 0,0:06:15.52,0:06:17.88,Default,,0,0,0,,Now, turn to page 50...
+Dialogue: 0,0:06:17.96,0:06:19.52,Default,,0,0,0,,Madam, may I go the bathroom?
+Dialogue: 0,0:06:19.64,0:06:20.92,Default,,0,0,0,,Really?
+Dialogue: 0,0:06:24.84,0:06:27.00,Default,,0,0,0,,Argh... what now?
+Dialogue: 0,0:06:39.04,0:06:40.80,Default,,0,0,0,,There’s been a new development.
+Dialogue: 0,0:06:40.92,0:06:43.04,Default,,0,0,0,,The General is\Nwaiting to brief us both.
+Dialogue: 0,0:06:43.12,0:06:45.48,Default,,0,0,0,,Agent Bakar and I have to leave now.
+Dialogue: 0,0:06:45.56,0:06:47.64,Default,,0,0,0,,Alicia, keep a close eye on Ali, okay?
+Dialogue: 0,0:06:47.84,0:06:49.44,Default,,0,0,0,,Don’t tell him anything,
+Dialogue: 0,0:06:49.52,0:06:51.08,Default,,0,0,0,,I don’t want him creating a scene.
+Dialogue: 0,0:06:51.16,0:06:53.28,Default,,0,0,0,,You know how he is, he easily panics.
+Dialogue: 0,0:06:53.36,0:06:54.20,Default,,0,0,0,,Mmmm.
+Dialogue: 0,0:06:54.32,0:06:55.92,Default,,0,0,0,,Hey I don’t panic easily.
+Dialogue: 0,0:06:56.72,0:06:59.04,Default,,0,0,0,,Comot, we need to find out\Nwhat this case is about!
+Dialogue: 0,0:07:06.56,0:07:07.32,Default,,0,0,0,,Oh no...
+Dialogue: 0,0:07:07.40,0:07:08.84,Default,,0,0,0,,my access has been blocked.
+Dialogue: 0,0:07:10.40,0:07:11.88,Default,,0,0,0,,Hah, I know!
+Dialogue: 0,0:07:19.16,0:07:21.72,Default,,0,0,0,,Oh... that’s where she keeps it.
+Dialogue: 0,0:07:22.16,0:07:24.64,Default,,0,0,0,,But... how am I\Ngoing to get my hands on it?
+Dialogue: 0,0:07:26.08,0:07:27.44,Default,,0,0,0,,Err... Alicia,
+Dialogue: 0,0:07:27.56,0:07:29.60,Default,,0,0,0,,how do I answer this question?
+Dialogue: 0,0:07:36.64,0:07:38.00,Default,,0,0,0,,Alicia, don’t move!
+Dialogue: 0,0:07:40.40,0:07:44.04,Default,,0,0,0,,Alicia, your hair... is so...
+Dialogue: 0,0:07:46.60,0:07:48.32,Default,,0,0,0,,Hmm... no way, no way.
+Dialogue: 0,0:07:48.56,0:07:49.80,Default,,0,0,0,,What to do, Comot?
+Dialogue: 0,0:07:53.20,0:07:54.12,Default,,0,0,0,,Comot!
+Dialogue: 0,0:07:54.20,0:07:55.92,Default,,0,0,0,,Give me back my chocolate bar!
+Dialogue: 0,0:07:56.68,0:07:58.32,Default,,0,0,0,,Alicia, stop her!
+Dialogue: 0,0:08:03.08,0:08:05.04,Default,,0,0,0,,Hey, what... that’s not fair!
+Dialogue: 0,0:08:15.40,0:08:17.76,Default,,0,0,0,,Ouch... that hurts.
+Dialogue: 0,0:08:18.12,0:08:19.76,Default,,0,0,0,,It’s your fault.
+Dialogue: 0,0:08:19.84,0:08:21.08,Default,,0,0,0,,I told you we have to...
+Dialogue: 0,0:08:22.60,0:08:24.00,Default,,0,0,0,,good job, Comot!
+Dialogue: 0,0:08:48.64,0:08:51.28,Default,,0,0,0,,We have to find a\Nsafer way in, Comot.
+Dialogue: 0,0:08:54.00,0:08:54.92,Default,,0,0,0,,Aaaahhh!
+Dialogue: 0,0:08:58.36,0:09:00.44,Default,,0,0,0,,Ali? What are you doing here?
+Dialogue: 0,0:09:00.56,0:09:01.32,Default,,0,0,0,,Shhhhh...
+Dialogue: 0,0:09:02.08,0:09:05.52,Default,,0,0,0,,Aren’t you banned\Nfrom the Academy?
+Dialogue: 0,0:09:05.60,0:09:07.48,Default,,0,0,0,,Huh, really?
+Dialogue: 0,0:09:08.08,0:09:10.12,Default,,0,0,0,,-Err, actually--\N-Actually, what?
+Dialogue: 0,0:09:10.24,0:09:12.52,Default,,0,0,0,,Oh, Moon... it’s nothing.
+Dialogue: 0,0:09:12.60,0:09:14.80,Default,,0,0,0,,Are you trying to sneak in?
+Dialogue: 0,0:09:15.08,0:09:16.00,Default,,0,0,0,,No way!
+Dialogue: 0,0:09:16.08,0:09:18.56,Default,,0,0,0,,Moon? Where are you?
+Dialogue: 0,0:09:19.32,0:09:23.52,Default,,0,0,0,,Err, Ali? You’re allowed\Nback in to the Academy now?
+Dialogue: 0,0:09:23.64,0:09:25.80,Default,,0,0,0,,Umm... Errr... Ahh...
+Dialogue: 0,0:09:35.92,0:09:39.04,Default,,0,0,0,,Did you guys notice\Nanything weird today?
+Dialogue: 0,0:09:40.32,0:09:41.28,Default,,0,0,0,,No...
+Dialogue: 0,0:09:41.68,0:09:45.52,Default,,0,0,0,,Because I heard General\Nwants to meet all the mentors.
+Dialogue: 0,0:09:45.68,0:09:47.16,Default,,0,0,0,,Seems like something\Nimportant is going on.
+Dialogue: 0,0:09:47.24,0:09:49.92,Default,,0,0,0,,Hmm, when I think about it,
+Dialogue: 0,0:09:50.00,0:09:52.72,Default,,0,0,0,,Agent Leon just\Ncancelled classes for today.
+Dialogue: 0,0:09:52.80,0:09:55.16,Default,,0,0,0,,So? What has that got to do with you?
+Dialogue: 0,0:09:55.24,0:09:58.64,Default,,0,0,0,,Maybe... there’s a connection to IRIS?
+Dialogue: 0,0:09:59.36,0:10:01.36,Default,,0,0,0,,Don’t you guys want to know\Nwhat that important thing is?
+Dialogue: 0,0:10:01.44,0:10:02.28,Default,,0,0,0,,I do! I do!
+Dialogue: 0,0:10:02.36,0:10:04.32,Default,,0,0,0,,But it doesn’t concern us.
+Dialogue: 0,0:10:04.40,0:10:06.12,Default,,0,0,0,,-Well, I’m just curious.
+Dialogue: 0,0:10:06.20,0:10:08.60,Default,,0,0,0,,-What if we get caught?
+Dialogue: 0,0:10:18.80,0:10:20.44,Default,,0,0,0,,Hey... just go on in.
+Dialogue: 0,0:10:20.52,0:10:21.60,Default,,0,0,0,,Wait, wait.
+Dialogue: 0,0:10:29.00,0:10:31.12,Default,,0,0,0,,Huh? That looks like...
+Dialogue: 0,0:10:36.48,0:10:37.60,Default,,0,0,0,,-Agent Rizwan
+Dialogue: 0,0:10:37.76,0:10:38.76,Default,,0,0,0,,General.
+Dialogue: 0,0:10:39.12,0:10:40.80,Default,,0,0,0,,{\an8}-A few hours ago,
+Dialogue: 0,0:10:40.88,0:10:45.64,Default,,0,0,0,,{\an8}Dos escaped from\NMATA’s detention cell.
+Dialogue: 0,0:10:45.88,0:10:46.84,Default,,0,0,0,,-She was our prime source to approach--\N-Who is that?
+Dialogue: 0,0:10:46.92,0:10:48.80,Default,,0,0,0,,-Uno’s right hand man.\N-What?
+Dialogue: 0,0:10:48.88,0:10:53.12,Default,,0,0,0,,...and investigate Uno’s activities.
+Dialogue: 0,0:10:53.52,0:10:56.36,Default,,0,0,0,,Based on the intel from Agent Rizwan,
+Dialogue: 0,0:10:56.48,0:11:00.16,Default,,0,0,0,,she fled towards North Cyberaya.
+Dialogue: 0,0:11:00.24,0:11:03.80,Default,,0,0,0,,Conduct a perimeter\Nsearch within the location.
+Dialogue: 0,0:11:03.92,0:11:08.04,Default,,0,0,0,,We must apprehend her\Nbefore she joins Uno again.
+Dialogue: 0,0:11:08.12,0:11:09.72,Default,,0,0,0,,Forgive me, General,
+Dialogue: 0,0:11:09.88,0:11:11.80,Default,,0,0,0,,for failing to stop her.
+Dialogue: 0,0:11:12.08,0:11:13.16,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:11:13.40,0:11:15.72,Default,,0,0,0,,You should have ensured
+Dialogue: 0,0:11:15.80,0:11:19.56,Default,,0,0,0,,you’re fully recovered\Nbefore you returned to duty.
+Dialogue: 0,0:11:25.40,0:11:27.96,Default,,0,0,0,,Please allow me\Nto join today’s mission.
+Dialogue: 0,0:11:28.04,0:11:28.84,Default,,0,0,0,,Huh?
+Dialogue: 0,0:11:28.92,0:11:31.56,Default,,0,0,0,,Give me a chance\Nto redeem my mistake...
+Dialogue: 0,0:11:31.84,0:11:34.72,Default,,0,0,0,,I will make sure they won’t succeed.
+Dialogue: 0,0:11:36.00,0:11:36.84,Default,,0,0,0,,Alright...
+Dialogue: 0,0:11:36.92,0:11:38.00,Default,,0,0,0,,Agent Karya,
+Dialogue: 0,0:11:38.08,0:11:40.52,Default,,0,0,0,,Rizwan will take your place.
+Dialogue: 0,0:11:41.12,0:11:41.96,Default,,0,0,0,,Remember,
+Dialogue: 0,0:11:42.36,0:11:46.12,Default,,0,0,0,,Dos is the key for us\Nto get close to Uno.
+Dialogue: 0,0:11:46.40,0:11:48.48,Default,,0,0,0,,You must not fail.
+Dialogue: 0,0:11:48.92,0:11:50.40,Default,,0,0,0,,Act immediately!
+Dialogue: 0,0:11:50.88,0:11:51.68,Default,,0,0,0,,Come on!
+Dialogue: 0,0:11:51.76,0:11:53.20,Default,,0,0,0,,Are you for real?
+Dialogue: 0,0:11:53.28,0:11:55.60,Default,,0,0,0,,What? We have to look for her now!
+Dialogue: 0,0:11:55.76,0:11:58.20,Default,,0,0,0,,But... it’s not our mission.
+Dialogue: 0,0:11:58.32,0:12:00.52,Default,,0,0,0,,We can’t just let her Get away, right?
+Dialogue: 0,0:12:00.68,0:12:02.68,Default,,0,0,0,,If she returns to Uno,
+Dialogue: 0,0:12:02.80,0:12:04.64,Default,,0,0,0,,they’ll be stronger.
+Dialogue: 0,0:12:07.52,0:12:08.64,Default,,0,0,0,,Anyway...
+Dialogue: 0,0:12:09.24,0:12:11.64,Default,,0,0,0,,if I can complete this mission,
+Dialogue: 0,0:12:12.08,0:12:14.40,Default,,0,0,0,,I can ask to come back to the academy.
+Dialogue: 0,0:12:14.48,0:12:16.68,Default,,0,0,0,,But it’s terribly dangerous.
+Dialogue: 0,0:12:16.80,0:12:19.72,Default,,0,0,0,,This mission is out of our league.
+Dialogue: 0,0:12:19.96,0:12:22.64,Default,,0,0,0,,Come on... don’t worry. I have IRIS.
+Dialogue: 0,0:12:22.72,0:12:26.12,Default,,0,0,0,,I can use the override mode\Nto beat them like before.
+Dialogue: 0,0:12:26.20,0:12:28.12,Default,,0,0,0,,Mmm... I don’t know, Ali.
+Dialogue: 0,0:12:28.20,0:12:30.08,Default,,0,0,0,,If the mentors find out,
+Dialogue: 0,0:12:30.16,0:12:32.08,Default,,0,0,0,,we’ll be dead meat.
+Dialogue: 0,0:12:32.68,0:12:35.40,Default,,0,0,0,,It’s up to you... I can go on my own.
+Dialogue: 0,0:12:35.48,0:12:36.64,Default,,0,0,0,,Let’s go, Comot!
+Dialogue: 0,0:12:52.32,0:12:53.44,Default,,0,0,0,,She might be here.
+Dialogue: 0,0:12:53.52,0:12:55.36,Default,,0,0,0,,We’ll spread out and find her.
+Dialogue: 0,0:12:59.80,0:13:02.20,Default,,0,0,0,,Huh? They’ve stopped\Non top of this building.
+Dialogue: 0,0:13:03.28,0:13:04.84,Default,,0,0,0,,Huh, okay, Comot.
+Dialogue: 0,0:13:04.92,0:13:06.56,Default,,0,0,0,,Whatever will be, will be...
+Dialogue: 0,0:13:06.68,0:13:07.64,Default,,0,0,0,,You ready?
+Dialogue: 0,0:13:10.80,0:13:13.40,Default,,0,0,0,,Comot?
+Dialogue: 0,0:13:13.48,0:13:14.48,Default,,0,0,0,,Ali!
+Dialogue: 0,0:13:15.64,0:13:17.48,Default,,0,0,0,,Are you okay?
+Dialogue: 0,0:13:17.56,0:13:19.48,Default,,0,0,0,,Huh? You guys...
+Dialogue: 0,0:13:19.80,0:13:20.84,Default,,0,0,0,,followed me?
+Dialogue: 0,0:13:20.92,0:13:24.72,Default,,0,0,0,,Well... we can’t exactly\Nlet you go on your own.
+Dialogue: 0,0:13:24.80,0:13:28.68,Default,,0,0,0,,Mmm... we’ll help you get\Nback into the Academy.
+Dialogue: 0,0:13:28.76,0:13:31.32,Default,,0,0,0,,I’m just here to watch\Nthe override mode.
+Dialogue: 0,0:13:31.40,0:13:33.08,Default,,0,0,0,,-Oh you...\N-What?
+Dialogue: 0,0:13:33.32,0:13:35.04,Default,,0,0,0,,So? What’s the plan?
+Dialogue: 0,0:13:39.76,0:13:43.00,Default,,0,0,0,,Okay, we’ll check\Nevery floor as we go up.
+Dialogue: 0,0:13:43.08,0:13:45.84,Default,,0,0,0,,I can use IRIS to do a quick scan...
+Dialogue: 0,0:13:45.96,0:13:47.08,Default,,0,0,0,,Don’t use the lift.
+Dialogue: 0,0:13:47.16,0:13:50.72,Default,,0,0,0,,We’ll use the stairs\Nto avoid the mentors...
+Dialogue: 0,0:14:00.52,0:14:02.40,Default,,0,0,0,,Whatever it is, we have to find Dos
+Dialogue: 0,0:14:02.48,0:14:04.68,Default,,0,0,0,,before Agent Rizwan\Nand the others find her.
+Dialogue: 0,0:14:11.60,0:14:13.32,Default,,0,0,0,,How much further?
+Dialogue: 0,0:14:14.16,0:14:15.60,Default,,0,0,0,,One more floor.
+Dialogue: 0,0:14:23.12,0:14:24.28,Default,,0,0,0,,Wow.
+Dialogue: 0,0:14:25.32,0:14:27.16,Default,,0,0,0,,Nice.
+Dialogue: 0,0:14:29.56,0:14:31.28,Default,,0,0,0,,Shhh... there’s someone up here!
+Dialogue: 0,0:14:31.36,0:14:33.04,Default,,0,0,0,,What do we do now?
+Dialogue: 0,0:14:46.64,0:14:48.44,Default,,0,0,0,,Shhh....
+Dialogue: 0,0:14:55.16,0:14:56.36,Default,,0,0,0,,Meow!
+Dialogue: 0,0:14:56.60,0:14:57.72,Default,,0,0,0,,Shhhhh!
+Dialogue: 0,0:15:07.24,0:15:08.20,Default,,0,0,0,,Agent Rizwan...
+Dialogue: 0,0:15:08.28,0:15:10.32,Default,,0,0,0,,Ali? What are you doing here?
+Dialogue: 0,0:15:10.52,0:15:11.52,Default,,0,0,0,,I...
+Dialogue: 0,0:15:12.72,0:15:14.32,Default,,0,0,0,,I want to help you\Nto recapture Dos.
+Dialogue: 0,0:15:14.76,0:15:18.32,Default,,0,0,0,,You shouldn’t be here.\NYou need to go, now!
+Dialogue: 0,0:15:18.40,0:15:20.00,Default,,0,0,0,,But Agent Rizwan, I--
+Dialogue: 0,0:15:20.08,0:15:21.04,Default,,0,0,0,,-Hurry, Ali!
+Dialogue: 0,0:15:23.32,0:15:25.12,Default,,0,0,0,,I don’t want you be here...
+Dialogue: 0,0:15:26.28,0:15:27.52,Default,,0,0,0,,listen to me...
+Dialogue: 0,0:15:27.76,0:15:30.72,Default,,0,0,0,,don’t get involved.
+Dialogue: 0,0:15:44.84,0:15:46.24,Default,,0,0,0,,You’re late!
+Dialogue: 0,0:15:47.56,0:15:49.16,Default,,0,0,0,,Why aren’t they fighting?
+Dialogue: 0,0:15:49.40,0:15:51.08,Default,,0,0,0,,You said this place is secure...
+Dialogue: 0,0:15:51.40,0:15:53.48,Default,,0,0,0,,what are they all doing here?
+Dialogue: 0,0:15:53.84,0:15:55.12,Default,,0,0,0,,I found her.
+Dialogue: 0,0:15:55.20,0:15:56.48,Default,,0,0,0,,Okay! Let’s go! Let’s go!
+Dialogue: 0,0:15:56.92,0:15:58.08,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:15:58.20,0:15:59.80,Default,,0,0,0,,I thought we had an agreement?
+Dialogue: 0,0:16:08.44,0:16:09.80,Default,,0,0,0,,Congratulations, Rizwan.
+Dialogue: 0,0:16:10.64,0:16:11.92,Default,,0,0,0,,Surrender yourself...
+Dialogue: 0,0:16:12.16,0:16:13.80,Default,,0,0,0,,You’ve got nowhere to run!
+Dialogue: 0,0:16:14.36,0:16:15.32,Default,,0,0,0,,True!
+Dialogue: 0,0:16:15.52,0:16:19.24,Default,,0,0,0,,You can never\Nrun from fate,
+Dialogue: 0,0:16:19.32,0:16:20.36,Default,,0,0,0,,Hmph.
+Dialogue: 0,0:16:21.12,0:16:23.08,Default,,0,0,0,,Enough, detain her!
+Dialogue: 0,0:17:11.88,0:17:14.20,Default,,0,0,0,,Rizwan! What is going on?
+Dialogue: 0,0:17:38.40,0:17:40.40,Default,,0,0,0,,Ali, what are we going to do?
+Dialogue: 0,0:17:40.56,0:17:42.56,Default,,0,0,0,,We have to get back\Nup immediately.
+Dialogue: 0,0:17:47.04,0:17:49.64,Default,,0,0,0,,Rizwan... You... try--
+Dialogue: 0,0:17:49.72,0:17:52.56,Default,,0,0,0,,Traitor!...\NHiyaah!
+Dialogue: 0,0:17:54.00,0:17:55.40,Default,,0,0,0,,Meow!
+Dialogue: 0,0:17:55.60,0:17:57.76,Default,,0,0,0,,Why?
+Dialogue: 0,0:17:58.44,0:17:59.44,Default,,0,0,0,,Ali... Enough!
+Dialogue: 0,0:18:05.24,0:18:07.52,Default,,0,0,0,,Why are you\Nturning against us, Agent Rizwan?
+Dialogue: 0,0:18:11.44,0:18:12.32,Default,,0,0,0,,Enough!
+Dialogue: 0,0:18:21.84,0:18:23.08,Default,,0,0,0,,Ali...
+Dialogue: 0,0:18:25.88,0:18:27.60,Default,,0,0,0,,R-0, what’s wrong?
